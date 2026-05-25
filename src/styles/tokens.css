@@ -1,0 +1,21 @@
+:root {
+  --bg: #0a0a0a;
+  --fg: #f4f1ea;
+  --line: #f4f1ea;
+  --muted: #8a8780;
+  --card: #141413;
+  --accent: #DCFF00;
+  --hot: #FF3D1F;
+  --line-w: 2px;
+  --border-thick: 3px;
+}
+
+[data-theme="light"] {
+  --bg: #f4f1ea;
+  --fg: #0a0a0a;
+  --line: #0a0a0a;
+  --muted: #6b6860;
+  --card: #ffffff;
+  --accent: #E8FF1A;
+  --hot: #FF2D00;
+}
